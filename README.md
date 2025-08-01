@@ -23,6 +23,8 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 ### Chaves Necessárias:
 - **Firebase:** projectId, apiKey, authDomain, etc.
 - **Google Gemini:** geminiApiKey
+- login admin: admin@cnv.com
+- senha admin: teste1
 
 📖 **Todas as configurações são salvas no Firestore em `config/app-settings`**
 
